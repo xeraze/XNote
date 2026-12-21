@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Lightweight desktop notes app for Windows built with Avalonia (C#) - everything stays local, no accounts and no cloud.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
